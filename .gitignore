@@ -1,0 +1,17 @@
+.DS_Store
+*.xcuserstate
+DerivedData/
+build/
+*.log
+.env
+.env.*
+*.mobileprovision
+*.p12
+*.cer
+*.key
+*.xcarchive
+private/
+source/
+VimTouchPrototype/
+*.xcodeproj
+*.xcworkspace
